@@ -25,6 +25,17 @@ I'm a **third-year student at Epitech**, building projects at the intersection o
 **Cloud & security:** Microsoft Azure · Entra ID · Intune · Microsoft 365<br>
 **AI & automation:** Machine learning · AI agents · Copilot Studio
 
+## Microsoft certifications
+
+| Certification | Credential |
+| :---: | :--- |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-transformation-leader.svg" alt="AI Transformation Leader badge" width="80"> | [Microsoft Certified: AI Transformation Leader](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/DAA5D06115E5E644?sharingId=33B58217D851FC3B) |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/ai-business-professional.svg" alt="AI Business Professional badge" width="80"> | [Microsoft Certified: AI Business Professional](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/CDFEC42C4E4CEB34?sharingId=33B58217D851FC3B) |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Fundamentals badge" width="80"> | [Microsoft 365 Certified: Copilot and Agent Administration Fundamentals](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/8D889D35EDC161FE?sharingId=33B58217D851FC3B) |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Fundamentals badge" width="80"> | [Microsoft Certified: Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/D701E505078118B0?sharingId=33B58217D851FC3B) |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Fundamentals badge" width="80"> | [Microsoft Certified: Security, Compliance, and Identity Fundamentals](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/4EA934AD65E0F9CA?sharingId=33B58217D851FC3B) |
+| <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Fundamentals badge" width="80"> | [Microsoft 365 Certified: Fundamentals](https://learn.microsoft.com/api/credentials/share/fr-fr/EliottRaguin-4455/947F2BC6C8647F65?sharingId=33B58217D851FC3B) |
+
 I'm always up for discovering a new technology, exchanging ideas, and learning alongside others.
 
 **Have a project or an opportunity in mind? Let's talk!**
