@@ -32,5 +32,5 @@ I'm always up for discovering a new technology, exchanging ideas, and learning a
 ---
 
 <p align="center">
-  <img src="./profil.gif" alt="A personal touch to finish" width="500" />
+  <img src="./assets/profil.gif" alt="A personal touch to finish" width="500" />
 </p>
