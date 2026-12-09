@@ -21,7 +21,7 @@ I'm a **third-year student at Epitech**, building projects at the intersection o
 
 ## My toolbox
 
-**Development:** Go · Python · C · SQL · React · React Native
+**Development:** C · C++ · Go · Python · Rust · TypeScript
 **Cloud & security:** Microsoft Azure · Entra ID · Intune · Microsoft 365
 **AI & automation:** Machine learning · AI agents · Copilot Studio
 
