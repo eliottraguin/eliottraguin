@@ -14,15 +14,15 @@ I'm a **third-year student at Epitech**, building projects at the intersection o
 
 ## A few projects that reflect what I do
 
-- ♟️ **my_torch** — A machine learning project focused on classifying chess positions: preparing data, designing a neural network, and training the model.
-- 🤖 **Sensai** — A project that lets me explore artificial intelligence and its applications.
-- 🔄 **AREA** — An automation platform developed as a team, with an architecture built around Go, PostgreSQL, React, and React Native.
+- ♟️ **[my_torch](https://github.com/eliottraguin/my_torch)** — A machine learning project focused on classifying chess positions: preparing data, designing a neural network, and training the model.
+- 🤖 **[Sensai](https://github.com/EthanCharpentier667/SenseiUwuMirror)** — A project that lets me explore artificial intelligence and its applications.
+- 🔄 **[AREA](https://github.com/eliottraguin/Area)** — An automation platform developed as a team, with an architecture built around Go, PostgreSQL, React, and React Native.
 - 🛡️ **Microsoft security and auditing** — Work focused on securing Microsoft environments, alongside hands-on experience with CTF challenges.
 
 ## My toolbox
 
-**Development:** C · C++ · Go · Python · Rust · TypeScript
-**Cloud & security:** Microsoft Azure · Entra ID · Intune · Microsoft 365
+**Development:** C · C++ · Go · Python · Rust · TypeScript<br>
+**Cloud & security:** Microsoft Azure · Entra ID · Intune · Microsoft 365<br>
 **AI & automation:** Machine learning · AI agents · Copilot Studio
 
 I'm always up for discovering a new technology, exchanging ideas, and learning alongside others.
