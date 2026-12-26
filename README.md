@@ -39,9 +39,3 @@ I'm a **third-year student at Epitech**, building projects at the intersection o
 I'm always up for discovering a new technology, exchanging ideas, and learning alongside others.
 
 **Have a project or an opportunity in mind? Let's talk!**
-
----
-
-<p align="center">
-  <img src="./assets/profil.gif" alt="A personal touch to finish" width="500" />
-</p>
